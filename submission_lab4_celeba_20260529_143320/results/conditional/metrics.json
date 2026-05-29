@@ -1,0 +1,9 @@
+{
+  "checkpoint": "outputs\\conditional\\checkpoints\\last.pt",
+  "mode": "conditional",
+  "num_real": 3000,
+  "num_fake": 3000,
+  "fid": 24.957283872396054,
+  "inception_score_mean": 2.414407467842102,
+  "inception_score_std": 0.06396585827246483
+}

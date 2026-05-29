@@ -1,0 +1,41 @@
+{
+  "args": {
+    "data_root": ".",
+    "prepared_dir": "data\\celeba_faces_64",
+    "mode": "unconditional",
+    "attr_name": "Male",
+    "out_dir": "outputs\\unconditional",
+    "device": "cuda",
+    "image_size": 64,
+    "latent_dim": 128,
+    "feature_maps": 64,
+    "batch_size": 64,
+    "epochs": 100,
+    "max_images": null,
+    "max_steps": null,
+    "max_train_seconds": 6600,
+    "num_workers": 2,
+    "lr": 0.0001,
+    "beta1": 0.0,
+    "beta2": 0.9,
+    "critic_steps": 5,
+    "lambda_gp": 10.0,
+    "sample_every": 500,
+    "checkpoint_every": 1000,
+    "seed": 42,
+    "amp": true,
+    "resume": null,
+    "init_from_unconditional": null
+  },
+  "dataset_size": 162770,
+  "device": "cuda",
+  "generator_parameters": 3806080,
+  "critic_parameters": 2764737,
+  "model_config": {
+    "mode": "unconditional",
+    "latent_dim": 128,
+    "feature_maps": 64,
+    "image_channels": 3,
+    "condition_dim": 0
+  }
+}
